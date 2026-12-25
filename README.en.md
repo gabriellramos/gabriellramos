@@ -38,7 +38,7 @@ I use AI to accelerate delivery without giving up on understanding every technic
 
 ---
 
-### 🌐 Production Project
+### 🌐 Production Projects
 
 #### [larissaramos.com.br](https://larissaramos.com.br) — Physiotherapy clinic website (Florianópolis, Brazil)
 
@@ -53,6 +53,42 @@ I use AI to accelerate delivery without giving up on understanding every technic
 - Structured local SEO (`MedicalClinic` JSON-LD, sitemap)
 - Full internationalization in `pt-BR`, `en`, and `es`
 - Google Ads and GA4 conversion tracking on contact buttons
+
+<details>
+  <summary>🖼️ <strong>View screenshots (larissaramos.com.br)</strong></summary>
+  <br />
+
+| Home (Hero) | About & Cookie Consent |
+| :---: | :---: |
+| <a href="assets/screenshots/larissaramos-hero.png"><img src="assets/screenshots/larissaramos-hero.png" alt="Larissa Ramos — Home page" width="420" /></a> | <a href="assets/screenshots/larissaramos-about.png"><img src="assets/screenshots/larissaramos-about.png" alt="Larissa Ramos — About section" width="420" /></a> |
+
+<sub>Click any image to enlarge.</sub>
+</details>
+
+<br />
+
+#### [humanitylink.online](https://www.humanitylink.online/) — Remote strategic HR consulting (Argentina, Uruguay & Brazil)
+
+<p align="left">
+  <a href="https://www.humanitylink.online/"><img src="https://img.shields.io/badge/Live%20site-humanitylink.online-7aa2f7?style=flat-square&logo=googlechrome&logoColor=white" alt="Live site" /></a>
+  <img src="https://img.shields.io/badge/i18n-ES%20%7C%20PT%20%7C%20EN-24283b?style=flat-square" alt="Multilingual ES, PT, EN" />
+</p>
+
+- Multilingual website (`es`, `pt`, and `en`) focused on 100% remote HR consulting for SMEs and professionals
+- Structured catalog of 5 service areas (Recruiting, Career/CV, Payroll, Personnel Administration, and Outsourced HR)
+- 4-step methodology, interactive FAQ accordion, and direct WhatsApp contact flows
+- Compliance notice for Argentina's Personal Data Protection Law (Law No. 25.326)
+
+<details>
+  <summary>🖼️ <strong>View screenshots (humanitylink.online)</strong></summary>
+  <br />
+
+| Home (Hero) | Identity | Services |
+| :---: | :---: | :---: |
+| <a href="assets/screenshots/humanitylink-hero.png"><img src="assets/screenshots/humanitylink-hero.png" alt="Humanity Link — Home page" width="280" /></a> | <a href="assets/screenshots/humanitylink-identity.png"><img src="assets/screenshots/humanitylink-identity.png" alt="Humanity Link — Identity section" width="280" /></a> | <a href="assets/screenshots/humanitylink-services.png"><img src="assets/screenshots/humanitylink-services.png" alt="Humanity Link — Services section" width="280" /></a> |
+
+<sub>Click any image to enlarge.</sub>
+</details>
 
 ---
 
