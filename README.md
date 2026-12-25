@@ -38,7 +38,7 @@ Uso IA para acelerar a entrega, sem abrir mão de entender cada decisão técnic
 
 ---
 
-### 🌐 Projeto em produção
+### 🌐 Projetos em produção
 
 #### [larissaramos.com.br](https://larissaramos.com.br) — Site institucional para clínica de fisioterapia (Florianópolis)
 
@@ -53,6 +53,42 @@ Uso IA para acelerar a entrega, sem abrir mão de entender cada decisão técnic
 - SEO local estruturado (JSON-LD `MedicalClinic`, sitemap)
 - Internacionalização completa em `pt-BR`, `en` e `es`
 - Rastreamento de conversões no Google Ads e GA4 nos botões de contato
+
+<details>
+  <summary>🖼️ <strong>Ver capturas de tela (larissaramos.com.br)</strong></summary>
+  <br />
+
+| Início (Hero) | Sobre Mim & Banner de Cookies |
+| :---: | :---: |
+| <a href="assets/screenshots/larissaramos-hero.png"><img src="assets/screenshots/larissaramos-hero.png" alt="Larissa Ramos — Página inicial" width="420" /></a> | <a href="assets/screenshots/larissaramos-about.png"><img src="assets/screenshots/larissaramos-about.png" alt="Larissa Ramos — Sobre Mim" width="420" /></a> |
+
+<sub>Clique em uma imagem para ampliar.</sub>
+</details>
+
+<br />
+
+#### [humanitylink.online](https://www.humanitylink.online/) — Consultoria estratégica de RH remota (Argentina, Uruguai e Brasil)
+
+<p align="left">
+  <a href="https://www.humanitylink.online/"><img src="https://img.shields.io/badge/Site%20ao%20vivo-humanitylink.online-7aa2f7?style=flat-square&logo=googlechrome&logoColor=white" alt="Site ao vivo" /></a>
+  <img src="https://img.shields.io/badge/i18n-ES%20%7C%20PT%20%7C%20EN-24283b?style=flat-square" alt="Multilíngue ES, PT, EN" />
+</p>
+
+- Site multilíngue (`es`, `pt` e `en`) com foco em atendimento 100% remoto para PMEs e profissionais
+- Catálogo estruturado de 5 frentes de serviço (Recrutamento, Carreira/CV, Folha, Administração de Pessoal e RH externo)
+- Metodologia em 4 etapas, FAQ interativo em acordeão e fluxos diretos de contato via WhatsApp
+- Aviso de conformidade com a Lei de Proteção de Dados Pessoais da Argentina (Lei 25.326)
+
+<details>
+  <summary>🖼️ <strong>Ver capturas de tela (humanitylink.online)</strong></summary>
+  <br />
+
+| Início (Hero) | Identidade | Serviços |
+| :---: | :---: | :---: |
+| <a href="assets/screenshots/humanitylink-hero.png"><img src="assets/screenshots/humanitylink-hero.png" alt="Humanity Link — Página inicial" width="280" /></a> | <a href="assets/screenshots/humanitylink-identity.png"><img src="assets/screenshots/humanitylink-identity.png" alt="Humanity Link — Nossa identidade" width="280" /></a> | <a href="assets/screenshots/humanitylink-services.png"><img src="assets/screenshots/humanitylink-services.png" alt="Humanity Link — Serviços" width="280" /></a> |
+
+<sub>Clique em uma imagem para ampliar.</sub>
+</details>
 
 ---
 
